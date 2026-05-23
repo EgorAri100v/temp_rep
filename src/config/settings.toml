@@ -1,0 +1,10 @@
+[bot]
+vk_token = "vk_group_token"
+#telegram_token = "your_telegram_bot_token"
+
+[webhook]
+vk_url = "https://your-server.com/vk_callback"
+#telegram_url = "https://your-server.com/telegram_callback"
+
+
+#[db]

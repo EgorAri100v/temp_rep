@@ -1,0 +1,2 @@
+vk_token = 'vk1.a.bn9rebQ422B6RmrGAoGhrVQvAKPMR84RrALLr7QgzlKhPfFK5kMJonWa_jcw9dip9lUFTDRz98fZ72qDL9CPVE0A3nXbgbzogkZW1II45GkOYQNE5C2QCMP-oB_w84QoQ5mM9-jnZFsN0soY33tm0kg4XijLuUiIhEEjciV3cc-8uYgb3QdjcVwAd0K-5Kdn56kEx4xDuGMJaGk6Wt__XQ'
+admins = []
